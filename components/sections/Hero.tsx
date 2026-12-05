@@ -66,7 +66,7 @@ export default function Hero() {
             <div className="mb-6">
               <p className="text-lg font-semibold md:text-xl" style={{ fontFamily: "var(--font-syne), sans-serif" }}>
                 <span className="text-[#6EE7B7]">Software Development Engineer</span>
-                <span className="ml-2 text-[#6EE7B7]">I</span>
+                <span className="ml-2 text-[#6EE7B7]">II</span>
               </p>
               <p className="mt-1 text-base text-[#6b6b80] md:text-base">
                 <span className="text-[#a0a0b8] font-medium">.NET & Angular</span> ·{" "}
